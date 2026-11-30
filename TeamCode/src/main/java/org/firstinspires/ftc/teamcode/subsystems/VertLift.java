@@ -5,6 +5,8 @@ import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class VertLift {
     public enum LiftPosition {
+
+        //TODO change the below values to their actual values, these are placeholder
         DOWN(-25, 25),               //min,max
         FLOWER(475, 525),            //min,max
         BLOCKING(775, 825),          //min,max
