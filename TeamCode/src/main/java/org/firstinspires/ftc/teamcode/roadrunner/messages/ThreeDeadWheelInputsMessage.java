@@ -10,8 +10,8 @@ public final class ThreeDeadWheelInputsMessage {
 
     public ThreeDeadWheelInputsMessage(PositionVelocityPair par0, PositionVelocityPair par1, PositionVelocityPair perp) {
         this.timestamp = System.nanoTime();
-        this.leftFront = par0;
-        this.rightFront = par1;
-        this.leftBack = perp;
+        this.leftFront = perp;
+        this.rightFront = par0;
+        this.leftBack = par1;
     }
 }
