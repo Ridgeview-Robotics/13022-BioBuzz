@@ -91,7 +91,7 @@ public class lockon_test extends LinearOpMode {
                     is_shooting = true;
                     visionPortal.resumeStreaming();
                 }
-
+                                                                                                                                                                                                                                                                                                                                                                                                                                        //q
                 if (is_shooting) {
                     if (ly_locales.get(0) == 0 && ly_locales.get(1)== 0 && ly_locales.get(2) == 0){
                         telemetry.addLine("✦✦✦edge✦case✦✦✦");
@@ -101,13 +101,13 @@ public class lockon_test extends LinearOpMode {
                     drivebot.driving_schematic(retaliation * (x_locales.get(0) - lx_locales.get(0)), retaliation * (y_locales.get(0) - ly_locales.get(0)), 0);
 
 
-                if (gamepad1.xWasReleased()) {
-                    retaliation += 0.1;
-                }
+                    if (gamepad1.xWasReleased()) {
+                        retaliation += 0.1;
+                    }
 
-                if (gamepad1.yWasReleased()) {
-                    retaliation -= 0.1;
-                }
+                    if (gamepad1.yWasReleased()) {
+                        retaliation -= 0.1;
+                    }
 
-            }
+                }
     }}}
