@@ -36,6 +36,10 @@ public class drivebot {
         drivetrain.set_motor_power(leftFrontPower, leftBackPower, rightBackPower, rightFrontPower);
     }
 
+    public void power_set(double a,double b,double c,double d){
+        drivetrain.set_motor_power(a,b,c,d);
+    }
+
 }
 
 

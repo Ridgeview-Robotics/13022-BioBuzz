@@ -20,9 +20,7 @@ public class lockonshoot_blue extends LinearOpMode {
     robot robot_new_robot;
     double launch_speed = 0;
     double retaliation = 20;
-
     boolean nectar_mode = false;
-
     private static final boolean USE_WEBCAM = true;
     private AprilTagProcessor aprilTag;
     private VisionPortal visionPortal;
