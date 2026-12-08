@@ -36,13 +36,12 @@ public class move_f extends LinearOpMode {
             telemetry.update();
         }
         drivebot.power_set(0,0,0,0);
-
+;
         runtime.reset();
         while (opModeIsActive() && (runtime.seconds() < 2)) {
             telemetry.addData("Path", "Leg 1: %4.1f S Elapsed", runtime.seconds());
             telemetry.update();
         }
-
 
         drivebot.power_set(F,F,F,F);
 
